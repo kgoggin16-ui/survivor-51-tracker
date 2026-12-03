@@ -108,7 +108,14 @@
                    { "tribe": "tovutu",
                     "votes": {"mike": "carter","jelly": "carter","devin": "carter","eric": "carter","sharonda": "carter","carter": "thienan","cristian": "thienan","thienan": "mike"},
                     "note": "Cristian won immunity for this vote. Carter chose not to play his idol." } ],
-      "out": [ { "id": "maggie", "how": "Voted out", "tribe": "tovutu" }, { "id": "carter", "how": "Voted out", "tribe": "tovutu" } ] }
+      "out": [ { "id": "maggie", "how": "Voted out", "tribe": "tovutu" }, { "id": "carter", "how": "Voted out", "tribe": "tovutu" } ] },
+    { "n": 11, "title": "My Fangs Feel a Little Sharp Today", "aired": "Dec 2",
+      "tribes": { "tovutu": ["thienan","mike","jelly","devin","eric","sharonda"] },
+      "tribals": [ { "tribe": "tovutu",
+                    "votes": {"jelly": ["cristian","cristian"]},
+                    "noVote": {"devin": "Safety Without Choice, played on him by Sharonda","eric": "Shot in the Dark, not safe"},
+                    "note": "The vote was 4-2. Recaps don't agree on every ballot, so only Jelly's two confirmed votes are shown. Sharonda won immunity." } ],
+      "out": [ { "id": "cristian", "how": "Voted out", "tribe": "tovutu" } ] }
   ],
 
   "alliances": {
@@ -219,6 +226,12 @@
         "note": "Cristian joined Sharonda's majority at the first vote, then sided with Carter at the second." },
       { "name": "Carter & Cristian", "kind": "Pair", "members": ["carter","cristian"],
         "note": "Voted together at the second Tribal, but came up short." }
+    ],
+    "11": [
+      { "name": "Helicopter Alliance", "kind": "Alliance", "members": ["devin","jelly","ori","sharonda","aaliyah"],
+        "note": "Strained: Devin was sent back to camp without a vote, and his extra vote ended up with Jelly." },
+      { "name": "Cristian & Sharonda", "kind": "Pair", "members": ["cristian","sharonda"],
+        "note": "Sharonda wanted Cristian and Jelly each to believe they were her number one." }
     ]
   },
 
@@ -314,6 +327,16 @@
         "note": "Carter chose not to play it and went home with it in his pocket." },
       { "id": "devin", "item": "Secret Extra Vote", "status": "Held", "knows": ["sharonda"],
         "note": "Recaps don't mention it being cast at either Tribal." }
+    ],
+    "11": [
+      { "id": "cristian", "item": "Hidden Immunity Idol", "status": "Lost",
+        "note": "Revealed this episode: Carter had passed it to Cristian before leaving. Cristian went home with it unplayed." },
+      { "id": "devin", "item": "Secret Extra Vote", "status": "Given away",
+        "note": "It ended up in Jelly's hands." },
+      { "id": "jelly", "item": "Secret Extra Vote", "status": "Played",
+        "note": "Devin's extra vote, cast by Jelly to seal the 4-2." },
+      { "id": "sharonda", "item": "Safety Without Choice", "status": "Played",
+        "note": "Used on Devin, who was safe but sent back to camp without a vote." }
     ]
   },
 
@@ -349,6 +372,9 @@
            "notes": {"carter": "Back on the radar as a possible winner after a few quiet weeks."} },
     "9": { "source": "DraftKings Network", "url": "https://dknetwork.draftkings.com/2026/11/21/survivor-51-power-rankings-fallout-after-episode-9/",
            "list": ["sharonda","carter","maggie","thienan","jelly","cristian","mike","eric","devin"],
-           "notes": {"maggie": "Her highest spot yet, after a sneaky-good week."} }
+           "notes": {"maggie": "Her highest spot yet, after a sneaky-good week."} },
+    "10": { "source": "DraftKings Network", "url": "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10/",
+           "list": ["sharonda","jelly","cristian","thienan","mike","devin","eric"],
+           "notes": {"jelly": "Rising, helped by her most important ally."} }
   }
 }
