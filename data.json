@@ -112,10 +112,16 @@
     { "n": 11, "title": "My Fangs Feel a Little Sharp Today", "aired": "Dec 2",
       "tribes": { "tovutu": ["thienan","mike","jelly","devin","eric","sharonda"] },
       "tribals": [ { "tribe": "tovutu",
-                    "votes": {"jelly": ["cristian","cristian"]},
+                    "votes": {"jelly": "cristian"},
                     "noVote": {"devin": "Safety Without Choice, played on him by Sharonda","eric": "Shot in the Dark, not safe"},
-                    "note": "The vote was 4-2. Recaps don't agree on every ballot, so only Jelly's two confirmed votes are shown. Sharonda won immunity." } ],
-      "out": [ { "id": "cristian", "how": "Voted out", "tribe": "tovutu" } ] }
+                    "note": "The vote was 4-2. Jelly cast her own vote for Cristian and Devin's extra vote for Thien An as idol insurance. The other ballots aren't confirmed. Sharonda won immunity." } ],
+      "out": [ { "id": "cristian", "how": "Voted out", "tribe": "tovutu" } ] },
+    { "n": 12, "title": "My Time Is Up", "aired": "Dec 9",
+      "tribes": { "tovutu": ["mike","jelly","devin","eric","sharonda"] },
+      "tribals": [ { "tribe": "tovutu",
+                    "votes": {"mike": "thienan","jelly": "thienan","sharonda": "thienan","eric": "thienan","devin": "eric","thienan": "eric"},
+                    "note": "Mike won immunity." } ],
+      "out": [ { "id": "thienan", "how": "Voted out", "tribe": "tovutu" } ] }
   ],
 
   "alliances": {
@@ -232,6 +238,14 @@
         "note": "Strained: Devin was sent back to camp without a vote, and his extra vote ended up with Jelly." },
       { "name": "Cristian & Sharonda", "kind": "Pair", "members": ["cristian","sharonda"],
         "note": "Sharonda wanted Cristian and Jelly each to believe they were her number one." }
+    ],
+    "12": [
+      { "name": "Helicopter Alliance", "kind": "Alliance", "members": ["devin","jelly","ori","sharonda","aaliyah"],
+        "note": "Split at Tribal: Sharonda and Jelly overruled Devin's plan." },
+      { "name": "Sharonda & Jelly", "kind": "Pair", "members": ["sharonda","jelly"],
+        "note": "Moved the vote onto Thien An, seeing her as the bigger challenge threat." },
+      { "name": "Devin & Thien An", "kind": "Pair", "members": ["devin","thienan"],
+        "note": "Devin tried to save Thien An and send Eric home instead; they voted together." }
     ]
   },
 
@@ -334,10 +348,11 @@
       { "id": "devin", "item": "Secret Extra Vote", "status": "Given away",
         "note": "It ended up in Jelly's hands." },
       { "id": "jelly", "item": "Secret Extra Vote", "status": "Played",
-        "note": "Devin's extra vote, cast by Jelly to seal the 4-2." },
+        "note": "Jelly cast Devin's extra vote for Thien An, as insurance in case Cristian played an idol." },
       { "id": "sharonda", "item": "Safety Without Choice", "status": "Played",
         "note": "Used on Devin, who was safe but sent back to camp without a vote." }
-    ]
+    ],
+    "12": []
   },
 
   "rankings": {
@@ -375,6 +390,9 @@
            "notes": {"maggie": "Her highest spot yet, after a sneaky-good week."} },
     "10": { "source": "DraftKings Network", "url": "https://dknetwork.draftkings.com/2026/11/28/survivor-power-rankings-season-51-episode-10/",
            "list": ["sharonda","jelly","cristian","thienan","mike","devin","eric"],
-           "notes": {"jelly": "Rising, helped by her most important ally."} }
+           "notes": {"jelly": "Rising, helped by her most important ally."} },
+    "11": { "source": "DraftKings Network", "url": "https://dknetwork.draftkings.com/2026/12/03/survivor-power-rankings-season-51-episode-11/",
+           "list": ["jelly","sharonda","devin","mike","thienan","eric"],
+           "notes": {"sharonda": "The top riser after driving Episode 11."} }
   }
 }
