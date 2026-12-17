@@ -121,7 +121,16 @@
       "tribals": [ { "tribe": "tovutu",
                     "votes": {"mike": "thienan","jelly": "thienan","sharonda": "thienan","eric": "thienan","devin": "eric","thienan": "eric"},
                     "note": "Mike won immunity." } ],
-      "out": [ { "id": "thienan", "how": "Voted out", "tribe": "tovutu" } ] }
+      "out": [ { "id": "thienan", "how": "Voted out", "tribe": "tovutu" } ] },
+    { "n": 13, "title": "Heavy Is the Head That Wears the Crown", "aired": "Dec 16",
+      "tribes": { "tovutu": ["sharonda"] },
+      "tribals": [ { "tribe": "tovutu",
+                    "votes": {"devin": "mike","sharonda": "mike","eric": "mike","jelly": "mike","mike": "eric"},
+                    "note": "Final five. Sharonda won immunity. Later, Eric won the final immunity and took Sharonda to the end; Devin beat Jelly at fire-making (after a restart). Sharonda won the season 9-0-0 at Final Tribal." } ],
+      "out": [ { "id": "mike", "how": "Voted out", "tribe": "tovutu" },
+               { "id": "jelly", "how": "Lost fire-making", "tribe": "tovutu" },
+               { "id": "eric", "how": "Runner-up (0 jury votes)", "tribe": "tovutu" },
+               { "id": "devin", "how": "Runner-up (0 jury votes)", "tribe": "tovutu" } ] }
   ],
 
   "alliances": {
@@ -246,6 +255,12 @@
         "note": "Moved the vote onto Thien An, seeing her as the bigger challenge threat." },
       { "name": "Devin & Thien An", "kind": "Pair", "members": ["devin","thienan"],
         "note": "Devin tried to save Thien An and send Eric home instead; they voted together." }
+    ],
+    "13": [
+      { "name": "Helicopter Alliance", "kind": "Alliance", "members": ["devin","jelly","ori","sharonda","aaliyah"],
+        "note": "Sharonda and Devin both reached Final Tribal, where Sharonda won every jury vote." },
+      { "name": "Eric & Sharonda", "kind": "Pair", "members": ["eric","sharonda"],
+        "note": "Eric won the final immunity and chose to take Sharonda to the end." }
     ]
   },
 
@@ -352,7 +367,8 @@
       { "id": "sharonda", "item": "Safety Without Choice", "status": "Played",
         "note": "Used on Devin, who was safe but sent back to camp without a vote." }
     ],
-    "12": []
+    "12": [],
+    "13": []
   },
 
   "rankings": {
@@ -393,6 +409,9 @@
            "notes": {"jelly": "Rising, helped by her most important ally."} },
     "11": { "source": "DraftKings Network", "url": "https://dknetwork.draftkings.com/2026/12/03/survivor-power-rankings-season-51-episode-11/",
            "list": ["jelly","sharonda","devin","mike","thienan","eric"],
-           "notes": {"sharonda": "The top riser after driving Episode 11."} }
+           "notes": {"sharonda": "The top riser after driving Episode 11."} },
+    "12": { "source": "DraftKings Network", "url": "https://dknetwork.draftkings.com/2026/12/11/survivor-power-rankings-season-51-episode-12/",
+           "list": ["sharonda","jelly","mike","devin","eric"],
+           "notes": {"mike": "The week's biggest riser.", "devin": "The week's biggest faller, seen as out of the winner conversation."} }
   }
 }
